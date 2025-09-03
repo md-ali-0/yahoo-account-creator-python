@@ -1,0 +1,27 @@
+{
+  "app_settings": {
+    "app_name": "MASS Yahoo Account Creator",
+    "version": "1.0.7.0",
+    "theme": "default"
+  },
+  "browser_settings": {
+    "headless": false,
+    "delay_between_actions": 2,
+    "use_proxy": false,
+    "proxy_address": "",
+    "proxy_port": ""
+  },
+  "name_generator": {
+    "use_random_names": true,
+    "use_name_list": false,
+    "name_list_file": "name_lists.txt"
+  },
+  "account_settings": {
+    "default_domain": "yahoo.com",
+    "password_length": 10,
+    "include_special_chars": true,
+    "include_numbers": true,
+    "auto_save_accounts": true,
+    "save_path": "created_accounts.csv"
+  }
+}
